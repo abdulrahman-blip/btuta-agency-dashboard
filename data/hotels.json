@@ -1,0 +1,50 @@
+[
+  {
+    "company_id": "C001",
+    "hotel_id": "H001",
+    "hotel_name": "Amman Plaza",
+    "city": "Amman",
+    "stars": 4,
+    "room_type": "Double",
+    "price_per_night": 85,
+    "currency": "USD",
+    "season": "High",
+    "min_nights": 2
+  },
+  {
+    "company_id": "C001",
+    "hotel_id": "H002",
+    "hotel_name": "Olive Tree",
+    "city": "Amman",
+    "stars": 3,
+    "room_type": "Twin",
+    "price_per_night": 62,
+    "currency": "USD",
+    "season": "Low",
+    "min_nights": 1
+  },
+  {
+    "company_id": "C002",
+    "hotel_id": "H101",
+    "hotel_name": "Almaty Grand",
+    "city": "Almaty",
+    "stars": 5,
+    "room_type": "Family Suite",
+    "price_per_night": 190,
+    "currency": "USD",
+    "season": "Low",
+    "min_nights": 3
+  },
+  {
+    "company_id": "C003",
+    "hotel_id": "H201",
+    "hotel_name": "Raouch\u00e9 Bay",
+    "city": "Beirut",
+    "stars": 4,
+    "room_type": "Sea View",
+    "price_per_night": 120,
+    "currency": "USD",
+    "season": "High",
+    "min_nights": 2
+  }
+]

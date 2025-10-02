@@ -1,0 +1,23 @@
+[
+  {
+    "company_id": "C001",
+    "company_name": "AlNokhba Tours",
+    "city": "Amman",
+    "country": "Jordan",
+    "email": "ops@alnokhba.tours"
+  },
+  {
+    "company_id": "C002",
+    "company_name": "Steppe Travel",
+    "city": "Almaty",
+    "country": "Kazakhstan",
+    "email": "sales@steppetravel.kz"
+  },
+  {
+    "company_id": "C003",
+    "company_name": "Cedar Trips",
+    "city": "Beirut",
+    "country": "Lebanon",
+    "email": "hello@cedartrips.co"
+  }
+]

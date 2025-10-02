@@ -1,0 +1,29 @@
+[
+  {
+    "company_id": "C001",
+    "transport_id": "T001",
+    "mode": "Private Car",
+    "capacity": 3,
+    "pricing_model": "per_day",
+    "price": 60,
+    "currency": "USD"
+  },
+  {
+    "company_id": "C002",
+    "transport_id": "T101",
+    "mode": "Minivan",
+    "capacity": 6,
+    "pricing_model": "per_transfer",
+    "price": 35,
+    "currency": "USD"
+  },
+  {
+    "company_id": "C003",
+    "transport_id": "T201",
+    "mode": "SUV",
+    "capacity": 4,
+    "pricing_model": "per_day",
+    "price": 75,
+    "currency": "USD"
+  }
+]

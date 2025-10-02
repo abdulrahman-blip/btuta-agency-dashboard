@@ -1,0 +1,46 @@
+[
+  {
+    "company_id": "C001",
+    "activity_id": "A001",
+    "activity_name": "Jerash Day Tour",
+    "city": "Jerash",
+    "duration_hours": 8,
+    "price_type": "per_person",
+    "price": 55,
+    "currency": "USD",
+    "includes_transport": true
+  },
+  {
+    "company_id": "C001",
+    "activity_id": "A002",
+    "activity_name": "Dead Sea Relax",
+    "city": "Dead Sea",
+    "duration_hours": 6,
+    "price_type": "per_person",
+    "price": 45,
+    "currency": "USD",
+    "includes_transport": false
+  },
+  {
+    "company_id": "C002",
+    "activity_id": "A101",
+    "activity_name": "Medeu Ice Rink & Shymbulak",
+    "city": "Almaty",
+    "duration_hours": 6,
+    "price_type": "per_person",
+    "price": 70,
+    "currency": "USD",
+    "includes_transport": false
+  },
+  {
+    "company_id": "C003",
+    "activity_id": "A201",
+    "activity_name": "Byblos Old Souk",
+    "city": "Byblos",
+    "duration_hours": 4,
+    "price_type": "per_person",
+    "price": 35,
+    "currency": "USD",
+    "includes_transport": true
+  }
+]

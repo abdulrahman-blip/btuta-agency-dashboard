@@ -1,0 +1,20 @@
+[
+  {
+    "company_id": "C001",
+    "min_group_size": 2,
+    "max_group_size": 10,
+    "min_lead_days": 2
+  },
+  {
+    "company_id": "C002",
+    "min_group_size": 1,
+    "max_group_size": 12,
+    "min_lead_days": 1
+  },
+  {
+    "company_id": "C003",
+    "min_group_size": 2,
+    "max_group_size": 15,
+    "min_lead_days": 3
+  }
+]
